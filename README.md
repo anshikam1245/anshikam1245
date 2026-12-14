@@ -92,10 +92,10 @@ An EDA-driven dashboard on Netflix content trends, genre patterns and release ti
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-boat-dark.svg"/>
-  <img src="./assets/p-boat-light.svg" width="372" alt="boAt UX teardown"/>
+  <img src="./assets/p-boat-light.svg" width="372" alt="boAt UX teardown, UX brand audit, desktop vs mobile"/>
 </picture>
 
-Taking apart boAt's e-commerce experience to see where the design helps people buy and where it quietly gets in their way.
+I took apart boAt's e-commerce experience, desktop and mobile side by side, to see where the design helps people buy and where it quietly gets in their way.
 
 </td>
 <td width="50%" valign="top">
@@ -135,7 +135,7 @@ Five builds from scratch, where I test design ideas in the browser instead of on
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/p-research-dark.svg"/>
-  <img src="./assets/p-research-light.svg" width="372" alt="Research: mental-health text classification"/>
+  <img src="./assets/p-research-light.svg" width="372" alt="Research: mental-health text classification, co-author, IEEE GSCon 2027, accepted"/>
 </picture>
 
 An NLP paper on classifying mental-health text. My part was mostly the unglamorous bit: building evaluation frameworks to check whether the model was actually right. That habit of verifying before trusting carries straight into how I approach design problems.
@@ -216,7 +216,7 @@ Van Gogh is the reason the sky up top looks like that (Monet is a close second).
   <img src="./assets/h-tabs-light.svg" width="100%" alt="Too many tabs open"/>
 </picture>
 
-<img src="./assets/tabs.svg" width="100%" alt="Right now: looking for product and UX design internships; IEEE GSCon 2027 paper under review; boAt UX teardown in progress; whatever psychology paper I'm obsessed with today."/>
+<img src="./assets/tabs.svg" width="100%" alt="Right now: looking for product and UX design internships; IEEE GSCon 2027 paper accepted, presenting soon; whatever psychology paper I'm obsessed with today."/>
 
 <br/>
 
