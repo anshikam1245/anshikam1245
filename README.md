@@ -187,7 +187,7 @@ An NLP paper on classifying mental-health text. My part was mostly the unglamoro
 I collect certifications the way some people collect stamps, mostly because I can't stop asking why something works before I'll trust that it does. I treat them less as credentials and more as checkpoints: proof I sat with an idea long enough to test it, not just skim it.
 
 <div align="center">
-<img src="./assets/credentials.svg" width="100%" alt="Badges and certifications: Enterprise Design Thinking Practitioner (IBM), Artificial Intelligence Fundamentals (IBM), Introduction to Large Language Models (IBM), AI for All (Yuva AI), Prompt Engineering."/>
+<img src="./assets/credentials.svg" width="100%" alt="Badges and certifications: Enterprise Design Thinking Practitioner (IBM), Artificial Intelligence Fundamentals (IBM), Introduction to Large Language Models (IBM), Inside LVMH Certificate: Creation and Branding, Retail and Client Experience (LVMH), Yuva AI for All (nasscom FutureSkills Prime), Prompt Engineering for Everyone (IBM)."/>
 </div>
 
 <p align="center"><sub><a href="https://www.credly.com/users/anshika-mittal.120405">View on Credly</a></sub></p>
