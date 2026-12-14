@@ -168,7 +168,8 @@ An NLP paper on classifying mental-health text. My part was mostly the unglamoro
 
 <table align="center">
 <tr><td><b>Product</b></td><td>Problem framing, user stories, feature prioritisation, roadmapping</td></tr>
-<tr><td><b>Design</b></td><td>Wireframing, prototyping, interaction design, branding</td></tr>
+<tr><td><b>Design</b></td><td>Wireframing, prototyping, interaction design, UI design</td></tr>
+<tr><td><b>Brand</b></td><td>Brand audits, brand consistency across platforms, visual identity, client experience</td></tr>
 <tr><td><b>Research</b></td><td>UX audits, heuristic evaluation, user flows, evaluation frameworks</td></tr>
 <tr><td><b>Data</b></td><td>EDA, statistics, dashboards</td></tr>
 <tr><td><b>AI</b></td><td>AI-assisted workflows that get me from research to prototype faster, without skipping the reasoning in between</td></tr>
